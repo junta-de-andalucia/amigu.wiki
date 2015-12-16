@@ -25,5 +25,5 @@ Entre las funcionalidades básicas del migrador están:
 * Datos y configuración de eMule
 * Configurar el fondo de escritorio
 * Importar las fuentes tipográficas
-* [[+ funcionalidades]]
+* [+ funcionalidades](https://github.com/junta-de-andalucia/amigu/wiki/caracteristicas)
     
